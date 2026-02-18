@@ -1,0 +1,7 @@
+{
+  "name": "CampusNavigator: Alumni Edition",
+  "description": "A high-performance campus navigation web app for alumni, featuring shortest-path routing, building history via Gemini AI, and an interactive map.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
